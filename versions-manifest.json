@@ -190,6 +190,18 @@
         "download_url": "https://github.com/actions/node-versions/releases/download/24.16.0-26265092718/node-24.16.0-darwin-x64.tar.gz"
       },
       {
+        "filename": "node-24.16.0-linux-arm64.tar.gz",
+        "arch": "arm64",
+        "platform": "linux",
+        "download_url": "https://github.com/actions/node-versions/releases/download/24.16.0-26265092718/node-24.16.0-linux-arm64.tar.gz"
+      },
+      {
+        "filename": "node-24.16.0-linux-x64.tar.gz",
+        "arch": "x64",
+        "platform": "linux",
+        "download_url": "https://github.com/actions/node-versions/releases/download/24.16.0-26265092718/node-24.16.0-linux-x64.tar.gz"
+      },
+      {
         "filename": "node-24.16.0-win32-arm64.7z",
         "arch": "arm64",
         "platform": "win32",
@@ -220,18 +232,6 @@
         "arch": "x64",
         "platform": "darwin",
         "download_url": "https://github.com/actions/node-versions/releases/download/24.15.0-24511264946/node-24.15.0-darwin-x64.tar.gz"
-      },
-      {
-        "filename": "node-24.15.0-linux-arm64.tar.gz",
-        "arch": "arm64",
-        "platform": "linux",
-        "download_url": "https://github.com/actions/node-versions/releases/download/24.15.0-24511264946/node-24.15.0-linux-arm64.tar.gz"
-      },
-      {
-        "filename": "node-24.15.0-linux-x64.tar.gz",
-        "arch": "x64",
-        "platform": "linux",
-        "download_url": "https://github.com/actions/node-versions/releases/download/24.15.0-24511264946/node-24.15.0-linux-x64.tar.gz"
       },
       {
         "filename": "node-24.15.0-win32-arm64.7z",
